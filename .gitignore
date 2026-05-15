@@ -1,0 +1,10 @@
+nimcache/
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.a
+
+/protocol_registry_service
+/src/protocol_registry_service
